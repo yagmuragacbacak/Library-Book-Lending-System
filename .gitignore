@@ -1,0 +1,23 @@
+# --- PYTHON İÇİN GEREKSİZLER ---
+
+# Derlenmiş dosyalar
+__pycache__/
+*.pyc
+
+# Sanal Ortam (Virtual Environment)
+.venv/
+env/
+venv/
+
+# Mac sistem dosyası (Sende oluşur)
+.DS_Store
+
+# Veritabanı dosyaları (Eğer varsa ve yüklemek istemiyorsan)
+*.db
+*.sqlite3
+
+# Gizli anahtarlar (API key vs varsa)
+.env
+
+# VS Code ayarları
+.vscode/
